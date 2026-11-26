@@ -1,0 +1,10 @@
+{
+  "name": "file-pane",
+  "version": "0.1.0",
+  "description": "Browse, view and edit files in a pane \u2014 usable from the Claude mobile app",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "hvrc"
+  },
+  "license": "MIT"
+}

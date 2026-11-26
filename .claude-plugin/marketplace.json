@@ -1,0 +1,13 @@
+{
+  "name": "hvrc-mods",
+  "owner": {
+    "name": "hvrc"
+  },
+  "plugins": [
+    {
+      "name": "file-pane",
+      "source": "./file-pane"
+    }
+  ],
+  "description": "Claude Code mods by hvrc: interface mods kept outside the session that wrote them."
+}
